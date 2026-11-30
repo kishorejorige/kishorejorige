@@ -14,6 +14,10 @@ Hi, I'm Kishore Kumar Jorige. I specialize in AI automation, AI agents and chatb
 * Produced 45 and 60 second sample AI promo videos with voiceover and music, made on a phone.
 * Hands-on with FastAPI, RAG, AI agents and Docker.
 
+## Live Projects
+
+- [Flashcards: AI Study App](https://flash-cards-silk-tau.vercel.app): full-stack app with an AI card generator. Next.js, TypeScript, MongoDB Atlas, Gemini API. [Source code](https://github.com/kishorejorige/flash-cards)
+- 
 ### Links
 
 * [Website](https://kishorejorige.github.io)
