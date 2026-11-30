@@ -16,8 +16,8 @@ Hi, I'm Kishore Kumar Jorige. I specialize in AI automation, AI agents and chatb
 
 ## Live Projects
 
-- [Flashcards: AI Study App](https://flash-cards-silk-tau.vercel.app): full-stack app with an AI card generator. Next.js, TypeScript, MongoDB Atlas, Gemini API. [Source code](https://github.com/kishorejorige/flash-cards)
-- 
+* [Flashcards: AI Study App](https://flash-cards-silk-tau.vercel.app): full-stack app with an AI card generator. Next.js, TypeScript, MongoDB Atlas, Gemini API. [Source code](https://github.com/kishorejorige/flash-cards)
+  
 ### Links
 
 * [Website](https://kishorejorige.github.io)
