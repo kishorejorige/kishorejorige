@@ -17,7 +17,8 @@ Hi, I'm Kishore Kumar Jorige. I specialize in AI automation, AI agents and chatb
 ## Live Projects
 
 * [Flashcards: AI Study App](https://flash-cards-silk-tau.vercel.app): full-stack app with an AI card generator. Next.js, TypeScript, MongoDB Atlas, Gemini API. [Source code](https://github.com/kishorejorige/flash-cards)
-  
+* [Coin Day Tracker](https://coin-day-tracker.onrender.com): read-only Pi wallet tracker. FastAPI, Pi SDK, Render. [Source code](https://github.com/kishorejorige/coin-day-tracker)
+
 ### Links
 
 * [Website](https://kishorejorige.github.io)
