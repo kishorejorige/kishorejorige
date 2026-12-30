@@ -1,4 +1,4 @@
-Hi, I'm Kishore Kumar Jorige. I specialize in AI automation, AI agents and chatbots, and web design for US small businesses.
+Hi, I'm Kishore Kumar Jorige. I specialize in AI automation, AI agents and chatbots, and web design for small businesses.
 
 ### What I Do
 
